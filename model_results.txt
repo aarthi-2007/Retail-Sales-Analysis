@@ -1,0 +1,5 @@
+Retail Sales Prediction Results
+---------------------------------
+MAE : 108.3
+RMSE : 151.92
+R2 Score : 0.97

@@ -1,0 +1,31 @@
+OrderID,OrderDate,Category,Region,Segment,Sales,Profit,Quantity,Discount
+1001,2024-01-05,Technology,East,Consumer,1200,300,3,0.10
+1002,2024-01-10,Furniture,West,Corporate,800,120,2,0.05
+1003,2024-01-15,Office Supplies,South,Home Office,450,80,5,0.00
+1004,2024-02-01,Technology,North,Consumer,1500,400,4,0.10
+1005,2024-02-08,Furniture,East,Corporate,700,90,2,0.15
+1006,2024-02-18,Office Supplies,West,Consumer,300,50,3,0.00
+1007,2024-03-05,Technology,South,Home Office,1800,500,5,0.05
+1008,2024-03-11,Furniture,North,Consumer,950,140,2,0.10
+1009,2024-03-20,Office Supplies,East,Corporate,520,100,4,0.00
+1010,2024-04-02,Technology,West,Consumer,2100,650,6,0.05
+1011,2024-04-09,Furniture,South,Home Office,780,110,2,0.10
+1012,2024-04-21,Office Supplies,North,Consumer,410,70,4,0.00
+1013,2024-05-03,Technology,East,Corporate,1700,450,5,0.05
+1014,2024-05-15,Furniture,West,Consumer,890,130,3,0.10
+1015,2024-05-22,Office Supplies,South,Corporate,560,95,5,0.00
+1016,2024-06-01,Technology,North,Home Office,2200,700,7,0.05
+1017,2024-06-12,Furniture,East,Consumer,920,145,3,0.10
+1018,2024-06-20,Office Supplies,West,Corporate,480,85,4,0.00
+1019,2024-07-04,Technology,South,Consumer,2500,820,8,0.05
+1020,2024-07-18,Furniture,North,Corporate,860,125,2,0.15
+1021,2024-08-02,Office Supplies,East,Home Office,600,110,6,0.00
+1022,2024-08-14,Technology,West,Consumer,1950,580,5,0.10
+1023,2024-08-28,Furniture,South,Consumer,990,155,3,0.05
+1024,2024-09-05,Office Supplies,North,Corporate,530,90,4,0.00
+1025,2024-09-17,Technology,East,Home Office,2400,760,7,0.05
+1026,2024-10-03,Furniture,West,Corporate,870,120,2,0.10
+1027,2024-10-16,Office Supplies,South,Consumer,620,115,5,0.00
+1028,2024-11-01,Technology,North,Consumer,2800,900,9,0.05
+1029,2024-11-13,Furniture,East,Home Office,940,150,3,0.10
+1030,2024-12-05,Technology,West,Corporate,3000,1000,10,0.05
